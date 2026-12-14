@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0647-palindromic-substrings) |
 | [0763-partition-labels](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0763-partition-labels) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0443-string-compression](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0647-palindromic-substrings) |
 | [0686-repeated-string-match](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0686-repeated-string-match) |
