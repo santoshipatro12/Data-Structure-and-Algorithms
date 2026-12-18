@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0853-car-fleet) |
 | [0867-transpose-matrix](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0904-fruit-into-baskets) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0853-car-fleet](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0922-sort-array-by-parity-ii) |
@@ -348,12 +350,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0844-backspace-string-compare) |
+| [0853-car-fleet](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0853-car-fleet) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0853-car-fleet) |
 ## Quicksort
 |  |
 | ------- |
