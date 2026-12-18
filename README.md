@@ -341,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0155-min-stack) |
 | [0844-backspace-string-compare](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0844-backspace-string-compare) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 ## Monotonic Stack
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0303-range-sum-query-immutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/santoshipatro12/Data-Structure-and-Algorithms/tree/master/0380-insert-delete-getrandom-o1) |
 ## Randomized
